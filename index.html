@@ -99,8 +99,6 @@ g.aan .deel.lijn{fill:none;stroke:#6d9200;stroke-width:6}
 .zaak img{display:block;width:100%;height:auto}
 .zaak .fotos{display:grid;gap:14px;max-width:690px}
 .zaak .fotos img+img{max-width:400px}
-.zaak blockquote{margin:28px 0 0;padding-top:24px;border-top:3px solid var(--groen)}
-.zaak blockquote strong{display:block;font:800 2.1rem/1 Kop,sans-serif;margin-bottom:8px}
 .zaak h2{margin-bottom:26px}
 .zaak p+p{margin-top:1em}
 
@@ -109,6 +107,15 @@ g.aan .deel.lijn{fill:none;stroke:#6d9200;stroke-width:6}
 .sfeer img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .sfeer p{margin-top:12px;font-size:.95rem;color:var(--grijs)}
 @media(max-width:820px){.sfeer div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--rand)*-1)}.sfeer img{flex:0 0 82%;width:82%;scroll-snap-align:start}}
+
+/* reviews */
+.klanten{padding:clamp(72px,10vw,136px) var(--rand);background:var(--vloer);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(36px,6vw,96px);align-items:start}
+.klanten>div p{margin:22px 0}
+.klanten ul{list-style:none;border-top:3px solid var(--inkt)}
+.klanten li{padding:22px 0;border-bottom:1px solid var(--lijn)}
+.klanten li p{font-size:1.3rem;line-height:1.4;font-weight:600}
+.klanten li span{display:block;margin-top:8px;color:var(--grijs);font-size:1rem}
+@media(max-width:820px){.klanten{grid-template-columns:minmax(0,1fr)}}
 
 /* autoprofijt */
 .profijt{background:var(--groen);padding:clamp(72px,9vw,120px) var(--rand)}
@@ -187,7 +194,7 @@ nav a{white-space:nowrap}
   <a class="merk" href="#top">Garage <span>Velsen</span></a>
   <nav aria-label="Hoofdmenu"><a href="#top">Werkplaats</a><a href="#apk">APK</a><a href="#zaak">Over ons</a><a href="#autoprofijt">AutoProfijt</a><a href="#verder">Occasions en verzekering</a><a href="#contact">Contact</a></nav>
   <a class="bel" href="tel:+31251274464">0251-274464</a>
-  <details class="menu" id="menu"><summary>Menu</summary><div><a href="#top">Werkplaats</a><a href="#apk">APK</a><a href="#zaak">Over ons</a><a href="#autoprofijt">AutoProfijt</a><a href="#werkbon">Werkbon en offerte</a><a href="#verder">Occasions en verzekering</a><a href="#contact">Contact</a></div></details>
+  <details class="menu" id="menu"><summary>Menu</summary><div><a href="#top">Werkplaats</a><a href="#apk">APK</a><a href="#zaak">Over ons</a><a href="#reviews">Reviews</a><a href="#autoprofijt">AutoProfijt</a><a href="#werkbon">Werkbon en offerte</a><a href="#verder">Occasions en verzekering</a><a href="#contact">Contact</a></div></details>
 </header>
 <main id="top">
 <section class="hal" id="hal" aria-label="Werkplaats">
@@ -274,12 +281,16 @@ nav a{white-space:nowrap}
   <div><h2>De groene deur, sinds 1999</h2>
   <p>Garage Velsen is het adres in Velsen en omgeving voor onderhoud en reparatie van alle merken, personenauto's en bedrijfsauto's. De afgelopen jaren hebben wij ons gespecialiseerd in Europese en Japanse auto's.</p>
   <p>Storingen zoeken wij met uitleesapparatuur van Bosch. Daarmee lezen wij elke moderne auto uit.</p>
-  <p>Wij zijn een universeel autobedrijf waar kwaliteit, vakmanschap en vriendelijkheid hand in hand gaan. We zijn flexibel, denken met u mee en leveren het totaalpakket voor uw auto.</p>
-  <blockquote><strong>“Top Garage”</strong><p>Louise uit Beverwijk, januari 2025. Beoordeling: 10, uit 1 review op <a href="https://www.klantenvertellen.nl/reviews/1078994/garage_velsen" target="_blank" rel="noopener">Klantenvertellen</a>.</p></blockquote></div>
+  <p>Wij zijn een universeel autobedrijf waar kwaliteit, vakmanschap en vriendelijkheid hand in hand gaan. We zijn flexibel, denken met u mee en leveren het totaalpakket voor uw auto.</p></div>
 </section>
 
 <section class="sfeer" aria-label="Sfeerbeelden"><div><img src="images/sfeer-motor.jpg" alt="Monteur kijkt onder een motorkap" loading="lazy" width="1012" height="675"><img src="images/sfeer-sleutel.jpg" alt="Hand met een steeksleutel bij een motor" loading="lazy" width="1200" height="800"><img src="images/sfeer-motorkap.jpg" alt="Auto met open motorkap" loading="lazy" width="1200" height="800"></div>
 <p>Sfeerbeelden, niet onze eigen werkplaats. Hier komen foto's van Garage Velsen zelf.</p></section>
+
+<section class="klanten" id="reviews">
+  <div><h2>4,3 van 5 op Google</h2><p>Gemiddelde uit 58 reviews. Hier staat een selectie.</p><a class="knop" href="https://www.google.com/maps/place/Garage+Velsen/data=!4m8!3m7!1s0x47c5f069e6a68773:0xf3976b876e48b256!8m2!3d52.4680309!4d4.6464334!9m1!1b1!16s%2Fg%2F1tjxdvww?hl=nl" target="_blank" rel="noopener">Lees alle reviews op Google</a></div>
+  <ul><li><p>“Vanochtend gebeld i.v.m. defecte veer, kon de auto gelijk langs brengen en 2 uur later was het al gemaakt. Ook nette prijs. Top!”</p><span>Matthijs D., Google, 2024</span></li><li><p>“Wij gaan hier altijd heen voor apk en onderhoud. Normale prijzen en altijd tevreden!”</p><span>Mama VanVier, Google, 2022</span></li><li><p>“Altijd normale prijzen, nooit teveel gerekend. APK altijd zonder rare of vergezochte reparaties.”</p><span>H. H., Google, 2021</span></li><li><p>“Alfa met 250.000 op de teller gekocht. (…) Gerepareerd zonder gezeur of kosten. Goede service.”</p><span>Jef P., Google, 2025</span></li><li><p>“Top Garage”</p><span>Louise, <a href="https://www.klantenvertellen.nl/reviews/1078994/garage_velsen" target="_blank" rel="noopener">Klantenvertellen</a>, 2025</span></li></ul>
+</section>
 
 <section class="profijt" id="autoprofijt">
   <h2>Eerst een prijs, dan pas sleutelen</h2>
