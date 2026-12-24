@@ -104,6 +104,12 @@ g.aan .deel.lijn{fill:none;stroke:#6d9200;stroke-width:6}
 .zaak h2{margin-bottom:26px}
 .zaak p+p{margin-top:1em}
 
+.sfeer{padding:0 var(--rand) clamp(72px,10vw,136px);background:#fff}
+.sfeer div{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sfeer img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.sfeer p{margin-top:12px;font-size:.95rem;color:var(--grijs)}
+@media(max-width:820px){.sfeer div{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--rand)*-1)}.sfeer img{flex:0 0 82%;width:82%;scroll-snap-align:start}}
+
 /* autoprofijt */
 .profijt{background:var(--groen);padding:clamp(72px,9vw,120px) var(--rand)}
 .profijt>p{font-size:1.25rem;margin-top:22px;max-width:52ch}
@@ -272,6 +278,9 @@ nav a{white-space:nowrap}
   <blockquote><strong>“Top Garage”</strong><p>Louise uit Beverwijk, januari 2025. Beoordeling: 10, uit 1 review op <a href="https://www.klantenvertellen.nl/reviews/1078994/garage_velsen" target="_blank" rel="noopener">Klantenvertellen</a>.</p></blockquote></div>
 </section>
 
+<section class="sfeer" aria-label="Sfeerbeelden"><div><img src="images/sfeer-motor.jpg" alt="Monteur kijkt onder een motorkap" loading="lazy" width="1012" height="675"><img src="images/sfeer-sleutel.jpg" alt="Hand met een steeksleutel bij een motor" loading="lazy" width="1200" height="800"><img src="images/sfeer-motorkap.jpg" alt="Auto met open motorkap" loading="lazy" width="1200" height="800"></div>
+<p>Sfeerbeelden, niet onze eigen werkplaats. Hier komen foto's van Garage Velsen zelf.</p></section>
+
 <section class="profijt" id="autoprofijt">
   <h2>Eerst een prijs, dan pas sleutelen</h2>
   <p>Wij zijn aangesloten bij AutoProfijt, een groep van bijna 200 zelfstandige garages. Dit merkt u daarvan.</p>
@@ -302,7 +311,7 @@ nav a{white-space:nowrap}
 </section>
 
 <section class="verder" id="verder">
-  <div><h3>Occasions</h3><p>Op zoek naar een andere auto? Bel ons en vraag wat er nu te koop staat.</p><a href="tel:+31251274464">Bel over occasions</a></div>
+  <div><h3>Occasions</h3><p>Op zoek naar een andere auto? Bekijk ons aanbod op AutoWereld, of bel ons op <a href="tel:+31251274464">0251-274464</a>.</p><a href="https://www.autowereld.nl/aanbieder/garage-velsen-64751/details.html" target="_blank" rel="noopener">Bekijk onze occasions</a></div>
   <div><h3>Autoverzekering</h3><p>Via Garage Velsen kunt u ook uw auto verzekeren. Dat regelt u online.</p><a href="https://verzekeringen.dealerservices.eu?page_id=437&amp;ref=a10581&amp;t=522d2632467959572d646c4b26315a2d6c62484e6c2d6226673d3d" target="_blank" rel="noopener">Naar de verzekering</a></div>
   <div><h3>APK-herinnering</h3><p>U kunt elk jaar een e-mail krijgen voordat uw APK verloopt.</p><a href="https://www.garagevelsen.nl/apk-velsen" target="_blank" rel="noopener">Herinnering aanvragen</a></div>
 </section>

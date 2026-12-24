@@ -11,3 +11,5 @@ Alles staat in `index.html`, inclusief lettertypen en foto's.
 - De balk "Ontwerpvoorstel" en de `noindex`-regel weghalen.
 
 De APK-datum komt uit de open data van de RDW (opendata.rdw.nl).
+
+Voor livegang: vervang `images/sfeer-*.jpg` (Unsplash) door eigen foto's van de garage en pas de `og:`-regels aan naar het echte adres.
